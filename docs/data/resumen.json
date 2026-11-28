@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-28T19:01Z",
+ "generado": "2026-11-28T20:01Z",
  "dia_huelga": "2026-11-11",
  "dias_referencia": [
   "2026-10-21",
@@ -1778,16 +1778,16 @@
  },
  "estado": {
   "open_meteo": {
-   "error": "Sin datos de 2026-11-25",
+   "error": null,
    "hoy": "2026-11-28",
-   "ultima_correcta": "2026-11-28T17:01Z",
-   "ultimo_intento": "2026-11-28T19:01Z"
+   "ultima_correcta": "2026-11-28T20:01Z",
+   "ultimo_intento": "2026-11-28T20:01Z"
   },
   "visor_ree": {
    "error": null,
    "pendientes": 1,
-   "ultima_correcta": "2026-11-28T19:01Z",
-   "ultimo_intento": "2026-11-28T19:01Z"
+   "ultima_correcta": "2026-11-28T20:01Z",
+   "ultimo_intento": "2026-11-28T20:01Z"
   }
  }
 }
