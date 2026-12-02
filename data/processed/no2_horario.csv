@@ -3798,14 +3798,13 @@ fecha,hora,estacion,nombre,grupo,no2_ugm3,fuente
 2026-11-04,2,12028001,Benicàssim,contraste,8.0,agencia_europea
 2026-11-04,2,12032001,Borriana,contraste,9.0,agencia_europea
 2026-11-04,2,12040010,Castelló - Grau,urbana,11.0,agencia_europea
-2026-11-04,2,12040015,Castelló - Patronat d'Esports,urbana,16.0,agencia_europea
+2026-11-04,2,12040015,Castelló - Patronat d'Esports,urbana,13.0,agencia_europea
 2026-11-04,2,12040020,Castelló - CEIP La Marina,urbana,3.0,agencia_europea
 2026-11-04,3,12005005,L'Alcora,contraste,6.0,agencia_europea
 2026-11-04,3,12009007,Almassora - CP Ochando,contraste,30.0,agencia_europea
 2026-11-04,3,12028001,Benicàssim,contraste,5.0,agencia_europea
 2026-11-04,3,12032001,Borriana,contraste,9.0,agencia_europea
 2026-11-04,3,12040010,Castelló - Grau,urbana,16.0,agencia_europea
-2026-11-04,3,12040015,Castelló - Patronat d'Esports,urbana,12.0,agencia_europea
 2026-11-04,3,12040020,Castelló - CEIP La Marina,urbana,8.0,agencia_europea
 2026-11-04,4,12005005,L'Alcora,contraste,6.0,agencia_europea
 2026-11-04,4,12009007,Almassora - CP Ochando,contraste,26.0,agencia_europea
@@ -4108,6 +4107,10 @@ fecha,hora,estacion,nombre,grupo,no2_ugm3,fuente
 2026-11-11,23,12040010,Castelló - Grau,urbana,10.0,agencia_europea
 2026-11-11,23,12040015,Castelló - Patronat d'Esports,urbana,5.0,agencia_europea
 2026-11-11,23,12040020,Castelló - CEIP La Marina,urbana,4.0,agencia_europea
+2026-11-18,0,12005005,L'Alcora,contraste,27.0,agencia_europea
+2026-11-18,0,12032001,Borriana,contraste,5.0,agencia_europea
+2026-11-18,0,12040015,Castelló - Patronat d'Esports,urbana,3.0,agencia_europea
+2026-11-18,0,12040020,Castelló - CEIP La Marina,urbana,0.0,agencia_europea
 2026-11-18,1,12005005,L'Alcora,contraste,24.0,agencia_europea
 2026-11-18,1,12009007,Almassora - CP Ochando,contraste,5.0,agencia_europea
 2026-11-18,1,12028001,Benicàssim,contraste,22.0,agencia_europea
@@ -4194,10 +4197,15 @@ fecha,hora,estacion,nombre,grupo,no2_ugm3,fuente
 2026-11-18,13,12040010,Castelló - Grau,urbana,7.0,agencia_europea
 2026-11-18,13,12040015,Castelló - Patronat d'Esports,urbana,6.0,agencia_europea
 2026-11-18,13,12040020,Castelló - CEIP La Marina,urbana,7.0,agencia_europea
+2026-11-18,14,12040015,Castelló - Patronat d'Esports,urbana,6.0,agencia_europea
 2026-11-18,14,12040020,Castelló - CEIP La Marina,urbana,10.0,agencia_europea
+2026-11-18,15,12040015,Castelló - Patronat d'Esports,urbana,6.0,agencia_europea
 2026-11-18,15,12040020,Castelló - CEIP La Marina,urbana,6.0,agencia_europea
+2026-11-18,16,12040015,Castelló - Patronat d'Esports,urbana,6.0,agencia_europea
 2026-11-18,16,12040020,Castelló - CEIP La Marina,urbana,3.0,agencia_europea
+2026-11-18,17,12040015,Castelló - Patronat d'Esports,urbana,7.0,agencia_europea
 2026-11-18,17,12040020,Castelló - CEIP La Marina,urbana,2.0,agencia_europea
+2026-11-18,18,12040015,Castelló - Patronat d'Esports,urbana,8.0,agencia_europea
 2026-11-18,18,12040020,Castelló - CEIP La Marina,urbana,0.0,agencia_europea
 2026-11-18,19,12040010,Castelló - Grau,urbana,8.0,agencia_europea
 2026-11-18,19,12040015,Castelló - Patronat d'Esports,urbana,7.0,agencia_europea
