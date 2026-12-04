@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-04T04:01Z",
+ "generado": "2026-12-04T05:01Z",
  "dia_huelga": "2026-11-11",
  "dias_referencia": [
   "2026-10-21",
@@ -1769,17 +1769,17 @@
     "nombre": "Borriana",
     "grupo": "contraste",
     "resumen": {
-     "desviacion_pct": 91.9,
-     "margen_inf_pct": -48.9,
-     "margen_sup_pct": 89.6,
-     "horas": 11,
-     "horas_fuera_banda": 7,
-     "veredicto": "por_encima",
+     "desviacion_pct": 99.6,
+     "margen_inf_pct": -43.4,
+     "margen_sup_pct": 119.2,
+     "horas": 9,
+     "horas_fuera_banda": 6,
+     "veredicto": "sin_diferencia",
      "horas_punta": {
-      "desviacion_pct": 27.9,
-      "margen_inf_pct": -45.0,
-      "margen_sup_pct": 134.4,
-      "horas": 5,
+      "desviacion_pct": 36.2,
+      "margen_inf_pct": -34.5,
+      "margen_sup_pct": 209.6,
+      "horas": 4,
       "horas_fuera_banda": 2,
       "veredicto": "sin_diferencia"
      }
@@ -1826,12 +1826,12 @@
       9.0,
       7.0,
       5.0,
+      3.5,
+      4.0,
+      4.0,
       3.0,
-      5.0,
-      3.0,
-      3.0,
-      11.5,
-      21.5,
+      4.0,
+      11.0,
       26.0,
       22.0,
       31.5,
@@ -1905,11 +1905,11 @@
       85.71,
       120.0,
       null,
-      120.0,
       null,
       null,
-      56.52,
-      -34.88,
+      null,
+      null,
+      27.27,
       -46.15,
       -36.36,
       -52.38,
@@ -1931,11 +1931,11 @@
       -57.14,
       -60.0,
       null,
-      -60.0,
       null,
       null,
-      -73.91,
-      -86.05,
+      null,
+      null,
+      -72.73,
       -76.92,
       -18.18,
       -42.86,
@@ -1957,11 +1957,11 @@
       14.29,
       20.0,
       null,
-      80.0,
       null,
       null,
-      108.7,
-      188.37,
+      null,
+      null,
+      463.64,
       69.23,
       90.91,
       30.16,
@@ -1975,7 +1975,7 @@
      "2026-11-04": 21,
      "2026-11-11": 24,
      "2026-11-18": 14,
-     "2026-11-25": 9
+     "2026-11-25": 14
     }
    },
    "12005005": {
@@ -3543,14 +3543,14 @@
  "estado": {
   "agencia_europea": {
    "error": null,
-   "ultima_correcta": "2026-12-04T04:01Z",
-   "ultimo_intento": "2026-12-04T04:01Z"
+   "ultima_correcta": "2026-12-04T05:01Z",
+   "ultimo_intento": "2026-12-04T05:01Z"
   },
   "eea_modificado": {
    "12005005": "Fri, 04 Dec 2026 03:57:52 GMT",
    "12009007": "Fri, 04 Dec 2026 03:57:57 GMT",
    "12028001": "Fri, 04 Dec 2026 03:58:02 GMT",
-   "12032001": "Fri, 04 Dec 2026 03:58:08 GMT",
+   "12032001": "Fri, 04 Dec 2026 04:54:38 GMT",
    "12040010": "Fri, 04 Dec 2026 03:58:17 GMT",
    "12040015": "Fri, 04 Dec 2026 03:58:24 GMT",
    "12040020": "Fri, 04 Dec 2026 03:58:29 GMT"
@@ -3563,25 +3563,25 @@
   "gva_ultimos": {
    "error": null,
    "modificado": "2026-12-03T11:19:34.381615",
-   "ultima_correcta": "2026-12-04T04:01Z",
-   "ultimo_intento": "2026-12-04T04:01Z"
+   "ultima_correcta": "2026-12-04T05:01Z",
+   "ultimo_intento": "2026-12-04T05:01Z"
   },
   "open_meteo": {
    "error": null,
    "hoy": "2026-12-04",
-   "ultima_correcta": "2026-12-04T04:01Z",
-   "ultimo_intento": "2026-12-04T04:01Z"
+   "ultima_correcta": "2026-12-04T05:01Z",
+   "ultimo_intento": "2026-12-04T05:01Z"
   },
   "prevista_ree": {
    "error": null,
-   "ultima_correcta": "2026-12-04T04:01Z",
-   "ultimo_intento": "2026-12-04T04:01Z"
+   "ultima_correcta": "2026-12-04T05:01Z",
+   "ultimo_intento": "2026-12-04T05:01Z"
   },
   "visor_ree": {
    "error": null,
    "pendientes": 1,
-   "ultima_correcta": "2026-12-04T04:01Z",
-   "ultimo_intento": "2026-12-04T04:01Z"
+   "ultima_correcta": "2026-12-04T05:01Z",
+   "ultimo_intento": "2026-12-04T05:01Z"
   }
  }
 }
