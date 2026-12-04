@@ -1,17 +1,17 @@
 {
   "agencia_europea": {
     "error": null,
-    "ultima_correcta": "2026-12-04T05:01Z",
-    "ultimo_intento": "2026-12-04T05:01Z"
+    "ultima_correcta": "2026-12-04T06:01Z",
+    "ultimo_intento": "2026-12-04T06:01Z"
   },
   "eea_modificado": {
-    "12005005": "Fri, 04 Dec 2026 03:57:52 GMT",
-    "12009007": "Fri, 04 Dec 2026 03:57:57 GMT",
-    "12028001": "Fri, 04 Dec 2026 03:58:02 GMT",
-    "12032001": "Fri, 04 Dec 2026 04:54:38 GMT",
-    "12040010": "Fri, 04 Dec 2026 03:58:17 GMT",
-    "12040015": "Fri, 04 Dec 2026 03:58:24 GMT",
-    "12040020": "Fri, 04 Dec 2026 03:58:29 GMT"
+    "12005005": "Fri, 04 Dec 2026 06:00:14 GMT",
+    "12009007": "Fri, 04 Dec 2026 06:00:19 GMT",
+    "12028001": "Fri, 04 Dec 2026 06:00:24 GMT",
+    "12032001": "Fri, 04 Dec 2026 06:00:30 GMT",
+    "12040010": "Fri, 04 Dec 2026 06:00:40 GMT",
+    "12040015": "Fri, 04 Dec 2026 06:00:46 GMT",
+    "12040020": "Fri, 04 Dec 2026 06:00:52 GMT"
   },
   "gva_historico": {
     "error": null,
@@ -21,24 +21,24 @@
   "gva_ultimos": {
     "error": null,
     "modificado": "2026-12-03T11:19:34.381615",
-    "ultima_correcta": "2026-12-04T05:01Z",
-    "ultimo_intento": "2026-12-04T05:01Z"
+    "ultima_correcta": "2026-12-04T06:01Z",
+    "ultimo_intento": "2026-12-04T06:01Z"
   },
   "open_meteo": {
     "error": null,
     "hoy": "2026-12-04",
-    "ultima_correcta": "2026-12-04T05:01Z",
-    "ultimo_intento": "2026-12-04T05:01Z"
+    "ultima_correcta": "2026-12-04T06:01Z",
+    "ultimo_intento": "2026-12-04T06:01Z"
   },
   "prevista_ree": {
     "error": null,
-    "ultima_correcta": "2026-12-04T05:01Z",
-    "ultimo_intento": "2026-12-04T05:01Z"
+    "ultima_correcta": "2026-12-04T06:01Z",
+    "ultimo_intento": "2026-12-04T06:01Z"
   },
   "visor_ree": {
     "error": null,
     "pendientes": 1,
-    "ultima_correcta": "2026-12-04T05:01Z",
-    "ultimo_intento": "2026-12-04T05:01Z"
+    "ultima_correcta": "2026-12-04T06:01Z",
+    "ultimo_intento": "2026-12-04T06:01Z"
   }
 }
