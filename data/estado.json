@@ -1,8 +1,8 @@
 {
   "agencia_europea": {
     "error": null,
-    "ultima_correcta": "2026-12-06T23:26Z",
-    "ultimo_intento": "2026-12-06T23:26Z"
+    "ultima_correcta": "2026-12-07T00:01Z",
+    "ultimo_intento": "2026-12-07T00:01Z"
   },
   "eea_modificado": {
     "12005005": "Sun, 06 Dec 2026 22:06:32 GMT",
@@ -21,24 +21,24 @@
   "gva_ultimos": {
     "error": null,
     "modificado": "2026-12-06T17:10:45.413700",
-    "ultima_correcta": "2026-12-06T23:26Z",
-    "ultimo_intento": "2026-12-06T23:26Z"
+    "ultima_correcta": "2026-12-07T00:01Z",
+    "ultimo_intento": "2026-12-07T00:01Z"
   },
   "open_meteo": {
     "error": null,
-    "hoy": "2026-12-06",
-    "ultima_correcta": "2026-12-06T23:26Z",
-    "ultimo_intento": "2026-12-06T23:26Z"
+    "hoy": "2026-12-07",
+    "ultima_correcta": "2026-12-07T00:01Z",
+    "ultimo_intento": "2026-12-07T00:01Z"
   },
   "prevista_ree": {
     "error": null,
-    "ultima_correcta": "2026-12-06T23:25Z",
-    "ultimo_intento": "2026-12-06T23:25Z"
+    "ultima_correcta": "2026-12-07T00:01Z",
+    "ultimo_intento": "2026-12-07T00:01Z"
   },
   "visor_ree": {
     "error": null,
     "pendientes": 1,
-    "ultima_correcta": "2026-12-06T23:25Z",
-    "ultimo_intento": "2026-12-06T23:25Z"
+    "ultima_correcta": "2026-12-07T00:01Z",
+    "ultimo_intento": "2026-12-07T00:01Z"
   }
 }
