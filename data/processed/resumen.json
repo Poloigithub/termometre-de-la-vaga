@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15T19:01Z",
+ "generado": "2026-12-15T20:01Z",
  "dia_huelga": "2026-11-11",
  "dias_referencia": [
   "2026-10-21",
@@ -3543,17 +3543,17 @@
  "estado": {
   "agencia_europea": {
    "error": null,
-   "ultima_correcta": "2026-12-15T19:01Z",
-   "ultimo_intento": "2026-12-15T19:01Z"
+   "ultima_correcta": "2026-12-15T20:01Z",
+   "ultimo_intento": "2026-12-15T20:01Z"
   },
   "eea_modificado": {
    "12005005": "Tue, 15 Dec 2026 19:00:51 GMT",
    "12009007": "Tue, 15 Dec 2026 19:00:56 GMT",
-   "12028001": "Tue, 15 Dec 2026 17:01:19 GMT",
-   "12032001": "Tue, 15 Dec 2026 17:01:25 GMT",
-   "12040010": "Tue, 15 Dec 2026 17:01:35 GMT",
-   "12040015": "Tue, 15 Dec 2026 17:01:41 GMT",
-   "12040020": "Tue, 15 Dec 2026 17:01:47 GMT"
+   "12028001": "Tue, 15 Dec 2026 19:01:00 GMT",
+   "12032001": "Tue, 15 Dec 2026 19:01:06 GMT",
+   "12040010": "Tue, 15 Dec 2026 19:01:15 GMT",
+   "12040015": "Tue, 15 Dec 2026 19:01:22 GMT",
+   "12040020": "Tue, 15 Dec 2026 19:01:27 GMT"
   },
   "gva_historico": {
    "error": null,
@@ -3563,25 +3563,25 @@
   "gva_ultimos": {
    "error": null,
    "modificado": "2026-12-14T11:51:54.133346",
-   "ultima_correcta": "2026-12-15T19:01Z",
-   "ultimo_intento": "2026-12-15T19:01Z"
+   "ultima_correcta": "2026-12-15T20:01Z",
+   "ultimo_intento": "2026-12-15T20:01Z"
   },
   "open_meteo": {
    "error": null,
    "hoy": "2026-12-15",
-   "ultima_correcta": "2026-12-15T19:01Z",
-   "ultimo_intento": "2026-12-15T19:01Z"
+   "ultima_correcta": "2026-12-15T20:01Z",
+   "ultimo_intento": "2026-12-15T20:01Z"
   },
   "prevista_ree": {
    "error": null,
-   "ultima_correcta": "2026-12-15T19:00Z",
-   "ultimo_intento": "2026-12-15T19:00Z"
+   "ultima_correcta": "2026-12-15T20:01Z",
+   "ultimo_intento": "2026-12-15T20:01Z"
   },
   "visor_ree": {
    "error": null,
    "pendientes": 1,
-   "ultima_correcta": "2026-12-15T19:00Z",
-   "ultimo_intento": "2026-12-15T19:00Z"
+   "ultima_correcta": "2026-12-15T20:00Z",
+   "ultimo_intento": "2026-12-15T20:00Z"
   }
  }
 }
