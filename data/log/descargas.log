@@ -50,3 +50,4 @@
 2026-11-28T19:01Z meteo valencia 2026-11-25: https://api.open-meteo.com/v1/forecast: http 429, 86 bytes
 2026-12-25T23:01Z prevista 2026-12-26: https://demanda.ree.es/WSvisionaMovilesPeninsulaRest/resources/prevProgPeninsula: http 200, 39 bytes
 2026-12-26T00:01Z prevista 2026-12-26: https://demanda.ree.es/WSvisionaMovilesPeninsulaRest/resources/prevProgPeninsula: http 200, 39 bytes
+2026-12-26T00:11Z prevista 2026-12-26: https://demanda.ree.es/WSvisionaMovilesPeninsulaRest/resources/prevProgPeninsula: http 200, 39 bytes
