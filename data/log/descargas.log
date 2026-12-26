@@ -77,3 +77,5 @@
 2026-12-26T21:01Z prevista 2026-12-26: https://demanda.ree.es/WSvisionaMovilesPeninsulaRest/resources/prevProgPeninsula: http 200, 39 bytes
 2026-12-26T21:59Z prevista 2026-12-26: https://demanda.ree.es/WSvisionaMovilesPeninsulaRest/resources/prevProgPeninsula: http 200, 39 bytes
 2026-12-26T22:01Z prevista 2026-12-26: https://demanda.ree.es/WSvisionaMovilesPeninsulaRest/resources/prevProgPeninsula: http 200, 39 bytes
+2026-12-26T23:02Z visor 2026-12-27: https://demanda.ree.es/WSvisionaMovilesPeninsulaRest/resources/demandaGeneracionPeninsula: http 503, 886 bytes
+2026-12-26T23:03Z prevista 2026-12-27: https://demanda.ree.es/WSvisionaMovilesPeninsulaRest/resources/prevProgPeninsula: http 503, 777 bytes
