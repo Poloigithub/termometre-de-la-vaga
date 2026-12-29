@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T13:01Z",
+ "generado": "2026-12-29T14:01Z",
  "dia_huelga": "2026-11-11",
  "dias_referencia": [
   "2026-10-21",
@@ -3543,17 +3543,17 @@
  "estado": {
   "agencia_europea": {
    "error": null,
-   "ultima_correcta": "2026-12-29T13:01Z",
-   "ultimo_intento": "2026-12-29T13:01Z"
+   "ultima_correcta": "2026-12-29T14:01Z",
+   "ultimo_intento": "2026-12-29T14:01Z"
   },
   "eea_modificado": {
-   "12005005": "Tue, 29 Dec 2026 11:10:16 GMT",
-   "12009007": "Tue, 29 Dec 2026 11:10:21 GMT",
-   "12028001": "Tue, 29 Dec 2026 11:10:26 GMT",
-   "12032001": "Tue, 29 Dec 2026 11:10:32 GMT",
-   "12040010": "Tue, 29 Dec 2026 11:10:42 GMT",
-   "12040015": "Tue, 29 Dec 2026 11:10:49 GMT",
-   "12040020": "Tue, 29 Dec 2026 11:10:55 GMT"
+   "12005005": "Tue, 29 Dec 2026 13:09:34 GMT",
+   "12009007": "Tue, 29 Dec 2026 13:09:38 GMT",
+   "12028001": "Tue, 29 Dec 2026 13:09:43 GMT",
+   "12032001": "Tue, 29 Dec 2026 13:09:48 GMT",
+   "12040010": "Tue, 29 Dec 2026 13:09:56 GMT",
+   "12040015": "Tue, 29 Dec 2026 13:10:02 GMT",
+   "12040020": "Tue, 29 Dec 2026 13:10:07 GMT"
   },
   "gva_historico": {
    "error": null,
@@ -3563,25 +3563,25 @@
   "gva_ultimos": {
    "error": null,
    "modificado": "2026-12-29T10:29:21.423351",
-   "ultima_correcta": "2026-12-29T13:01Z",
-   "ultimo_intento": "2026-12-29T13:01Z"
+   "ultima_correcta": "2026-12-29T14:01Z",
+   "ultimo_intento": "2026-12-29T14:01Z"
   },
   "open_meteo": {
    "error": null,
    "hoy": "2026-12-29",
-   "ultima_correcta": "2026-12-29T13:01Z",
-   "ultimo_intento": "2026-12-29T13:01Z"
+   "ultima_correcta": "2026-12-29T14:01Z",
+   "ultimo_intento": "2026-12-29T14:01Z"
   },
   "prevista_ree": {
    "error": null,
-   "ultima_correcta": "2026-12-29T13:01Z",
-   "ultimo_intento": "2026-12-29T13:01Z"
+   "ultima_correcta": "2026-12-29T14:01Z",
+   "ultimo_intento": "2026-12-29T14:01Z"
   },
   "visor_ree": {
    "error": null,
    "pendientes": 1,
-   "ultima_correcta": "2026-12-29T13:01Z",
-   "ultimo_intento": "2026-12-29T13:01Z"
+   "ultima_correcta": "2026-12-29T14:01Z",
+   "ultimo_intento": "2026-12-29T14:01Z"
   }
  }
 }
