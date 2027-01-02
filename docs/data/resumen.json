@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-02T09:01Z",
+ "generado": "2027-01-02T10:01Z",
  "dia_huelga": "2026-11-11",
  "dias_referencia": [
   "2026-10-21",
@@ -1780,14 +1780,14 @@
   "open_meteo": {
    "error": null,
    "hoy": "2027-01-02",
-   "ultima_correcta": "2027-01-02T09:01Z",
-   "ultimo_intento": "2027-01-02T09:01Z"
+   "ultima_correcta": "2027-01-02T10:00Z",
+   "ultimo_intento": "2027-01-02T10:00Z"
   },
   "visor_ree": {
    "error": null,
    "pendientes": 1,
-   "ultima_correcta": "2027-01-02T09:00Z",
-   "ultimo_intento": "2027-01-02T09:00Z"
+   "ultima_correcta": "2027-01-02T10:00Z",
+   "ultimo_intento": "2027-01-02T10:00Z"
   }
  }
 }
